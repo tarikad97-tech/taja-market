@@ -1,0 +1,251 @@
+/* =========================
+   RESET
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    background: #f4f6f9;
+    padding-top: 70px;
+}
+
+.page-content {
+    flex: 1 0 auto; /* يسمح له بالتمدد */
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #ffffff;
+    padding: 10px 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,.25);
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #ff9900;
+}
+
+.navbar-content {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo-box {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #ff9900;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+.logo-box img {
+    width: 42px;
+    border-radius: 8px;
+}
+
+/* =========================
+   CART CARD
+========================= */
+.cart-12 {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #fff;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    margin-bottom: 15px;
+}
+
+.cart-img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.cart-info {
+    flex-grow: 1;
+}
+
+.cart-info h5 {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.cart-price {
+    color: #ff4d4f;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+.cart-qty {
+    width: 55px;
+    text-align: center;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 4px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+.d-flex a.btn-outline-secondary {
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    line-height: 32px;
+    border-radius: 50%;
+}
+
+.btn-remove {
+    background-color: #ff4d4f;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 7px 12px;
+    transition: background 0.3s;
+}
+
+.btn-remove:hover {
+    background-color: #d9363e;
+}
+
+/* =========================
+   ORDER SUMMARY
+========================= */
+.order-summary {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 90px;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 1rem;
+}
+
+.summary-row.total {
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.btn-checkout {
+    width: 100%;
+    background-color: #ff4d4f;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: background 0.3s;
+}
+
+.btn-checkout:hover {
+    background-color: #d9363e;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    background: #111;
+    color: #ccc;
+    padding: 40px 0 20px;
+    margin-top: auto; /* مهم */
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 15px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 25px;
+}
+
+.footer h5 {
+    color: #fff;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.footer p,
+.footer a {
+    color: #aaa;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    color: #ff9900;
+}
+
+.footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer ul li {
+    margin-bottom: 8px;
+}
+
+.footer-social a {
+    display: inline-block;
+    margin-right: 10px;
+    font-size: 18px;
+    color: #fff;
+}
+
+.footer-social a:hover {
+    color: #ff9900;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #333;
+    margin-top: 25px;
+    padding-top: 15px;
+    font-size: 13px;
+    color: #777;
+}
+.footer {
+    flex-shrink: 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+    .col-9, .col-3 { width: 100%; max-width: 100%; flex: 100%; }
+    .order-summary { margin-top: 20px; }
+}
+
+@media (max-width: 768px) {
+    .cart-12 { flex-direction: column; align-items: flex-start; }
+    .cart-img { width: 100%; max-width: 240px; height: auto; }
+    .cart-info { width: 100%; }
+}

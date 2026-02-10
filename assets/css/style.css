@@ -1,0 +1,766 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+    direction:ltr ;
+    padding-top: 70px;
+}
+
+.navbar a {
+    text-decoration: none;
+}
+.navbar a,
+.navbar a:hover,
+.navbar a:focus,
+.navbar a:active {
+    color: #ff9900;
+    text-decoration: none;
+}
+
+
+/* Navbar */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #ffffff;
+    padding: 10px 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,.25);
+}
+
+.navbar-content {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-decoration: none;
+}
+
+ .logo-box {
+    display: flex;
+    align-items: center;
+    gap: 1px;
+    color: #ff9900;
+    font-weight: bold;
+    font-size: 25px;
+    text-decoration: none;
+}
+
+.logo-box img {
+    width: 42px;
+    border-radius: 8px;
+}
+/* ===== CATEGORY BAR ===== */
+.category-bar {
+   
+    position: sticky;
+    top: 60px;
+    z-index: 999;
+}
+
+.category-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 8px 15px;
+    display: flex;
+    gap: 14px;
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+.category-container a {
+    padding: 6px 16px;
+    background: #f4f4f4;
+    border-radius: 20px;
+    font-size: 14px;
+    color: #333;
+    text-decoration: none;
+    transition: .25s;
+}
+
+.category-container a:hover {
+    background: #ff5000;
+    color: #fff;
+}
+
+.active-cat {
+    background: #ff5000 !important;
+    color: #fff !important;
+}
+
+/* ===== CART ===== */
+.cart-btn {
+    position: relative;
+    font-size: 22px;
+    color: #fff;
+    text-decoration: none;
+}
+
+.cart-count {
+    position: absolute;
+    top: -6px;
+    left: -8px;
+    background: red;
+    color: #fff;
+    font-size: 12px;
+    padding: 2px 6px;
+    border-radius: 50%;
+}
+
+/* ===== زر الإضافة للسلة دائري ===== */
+.taja-btn-cart {
+    position: absolute;
+    bottom: 180px;
+    left: 20px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+ 
+    color: #000000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+
+    transition: transform 0.2s, box-shadow 0.2s;
+    z-index: 10;
+}
+
+.taja-btn-cart:hover {
+    transform: scale(1.1);
+    text-decoration: none;
+    color:#ff5000; 
+}
+
+/* ===== بطاقات المنتجات ===== */
+.taja-card {
+    overflow: hidden;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    background-color: #fff;
+
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.taja-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.taja-card-img-top {
+    width: 100%;
+    height: 260px; /* ثابت */
+    object-fit: cover;
+}
+
+.taja-card-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+}
+
+.taja-card-title {
+    font-size: 18px;
+    color: #000;
+
+    min-height: 52px; /* لضبط ارتفاع العنوان */
+    line-height: 1.2;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2; /* سطرين فقط */
+    -webkit-box-orient: vertical;
+}
+
+.taja-card-text {
+    font-size: 20px;
+    color: #d67d00;
+    margin-top: auto; /* يبقى السعر في الأسفل */
+}
+
+.taja-btn-buy {
+    background-color:#ff5000; 
+    color: #fff;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: background-color 0.2s, transform 0.2s, box-shadow 0.2s;
+    text-decoration: none;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.taja-btn-buy:hover {
+    background-color: #e04a00;
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255,80,0,0.3);
+       text-decoration: none;
+}
+
+/* ===== Responsive Adjustments ===== */
+@media (max-width: 768px) {
+    .taja-card-img-top {
+        height: 200px;
+    }
+    .taja-card-title {
+        min-height: 48px;
+        font-size: 20px;
+    }
+    .taja-card-text {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .taja-card-img-top {
+        height: 380px;
+    }
+    .taja-card-title {
+        font-size: 18px;
+        min-height: 42px;
+    }
+    .taja-card-text {
+        font-size: 16px;
+    }
+}
+/* Title */
+h4 {
+    margin: 25px 0;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Cards */
+.card a {
+    border: none;
+    border-radius: 14px;
+    overflow: hidden;
+    background: #fbfbfb;
+    transition: .3s;
+    box-shadow: 0 4px 12px rgba(0,0,0,.08);
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,.15);
+}
+
+.card img {
+    height: 300px;
+    border-radius: 10%;
+    object-fit: cover;
+    background: #f7f7f7;
+}
+
+.card-body {
+    padding: 15px;
+}
+
+.card-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #222;
+}
+
+.card-text {
+    color: #28a745;
+    font-size: 17px;
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+/* Button */
+.card .btn {
+    background: linear-gradient(135deg,#ff9900,#ff6600);
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 25px;
+    transition: .3s;
+    width: 100%;
+}
+
+.card .btn:hover {
+    opacity: .9;
+    transform: scale(1.03);
+}
+
+
+   /* prouduct.php */
+   /* ===== Product Page Style (AliExpress-like) ===== */
+/* Product Layout */
+/* ================= Product Page ================= */
+/* ================= PRODUCT IMAGES ================= */
+.product-images {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.product-main {
+    width: 100%;
+    border: 1px solid #eaeaea;
+    border-radius: 6px;
+    overflow: hidden;
+    text-align: center;
+}
+
+.product-main img {
+    width: 100%;
+    max-height: 450px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.product-main img:hover {
+    transform: scale(1.05);
+}
+
+.product-thumbs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.product-thumbs img {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 6px;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.product-thumbs img:hover,
+.product-thumbs img.active {
+    border-color: #ff5000;
+    transform: scale(1.1);
+}
+/* ================= PRODUCT PAGE BUTTONS ================= */
+.btn2, .btn45 {
+    display: inline-block;
+    width: 100%;
+    padding: 12px 0;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+/* Buy Now Button */
+.btn2 {
+    background-color: #ff5000; /* علي اكسبريس برتقالي */
+    color: #fff;
+}
+
+.btn2:hover {
+    background-color: #e04a00;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255,80,0,0.3);
+}
+
+/* Add To Cart Button */
+.btn45 {
+    background-color: #f5f5f5;
+    color: #333;
+    border: 1px solid #ccc;
+}
+
+.btn45:hover {
+    background-color: #eaeaea;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+/* ===== Seller Box Container ===== */
+.seller-box {
+    background-color: #fff;
+    border: 1px solid #e5e5e5;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    font-family: 'Arial', sans-serif;
+}
+
+/* ===== Shipping / Delivery List ===== */
+.seller-box ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 10px 0;
+    font-size: 14px;
+    color: #555;
+}
+
+.seller-box ul li {
+    margin-bottom: 8px;
+}
+
+/* ===== Quantity Box ===== */
+.seller-box .mb-2 b {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 15px;
+}
+
+.seller-box input#qty {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    height: 35px;
+    font-size: 16px;
+}
+
+/* ===== Quantity Buttons ===== */
+.btn111, .btn222 {
+    width: 35px;
+    height: 35px;
+    font-size: 18px;
+    font-weight: bold;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #fff;
+    color: #333;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn111:hover, .btn222:hover {
+    background-color: #f5f5f5;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* ===== Add To Cart Button ===== */
+.btn425 {
+    background-color: #053d92; /* برتقالي علي اكسبريس */
+    color: #fff;
+    font-size: 16px;
+    width: 200px;
+    padding: 12px 0;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn425:hover {
+    background-color: #004be0;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255,80,0,0.3);
+}
+
+/* ===== Responsive Adjustments ===== */
+@media (max-width: 768px) {
+    .seller-box {
+        margin-top: 20px;
+        text-align: left;
+    }
+
+    .btn111, .btn222, input#qty {
+        margin: 0 3px;
+    }
+}
+
+
+/* Responsive for mobile */
+@media (max-width: 768px) {
+    .product-thumbs {
+        justify-content: flex-start;
+        overflow-x: auto;
+        padding-bottom: 5px;
+    }
+
+    .product-thumbs img {
+        flex-shrink: 0;
+    }
+
+    .product-main img {
+        max-height: 300px;
+    }
+}
+
+
+                                                      /* checkout page  */
+
+            /* ===== BODY & CONTAINER ===== */
+
+/* =========================
+   CHECKOUT SECTION
+========================= */
+
+.container {
+    max-width: 980px;
+}
+
+/* ===== Cards ===== */
+
+.st5,
+.st4 {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 20px;
+    margin-bottom: 18px;
+    border: 1px solid #ececec;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.05);
+}
+
+.st5 h5,
+.st4 h5 {
+    font-weight: 700;
+    margin-bottom: 16px;
+    font-size: 18px;
+}
+
+/* ===== Items List ===== */
+
+.list-group-item {
+    border: none !important;
+    border-bottom: 1px solid #f1f1f1 !important;
+    padding: 14px 0;
+}
+
+.list-group-item:last-child {
+    border-bottom: none !important;
+}
+
+.list-group-item strong {
+    font-size: 15px;
+    color: #222;
+}
+
+.list-group-item small {
+    color: #777;
+    font-size: 13px;
+}
+
+.list-group-item span {
+    font-weight: 700;
+    color: #ff4747;
+    font-size: 15px;
+}
+
+/* ===== Summary Rows ===== */
+
+.st3,
+.st2,
+.st1 {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.st3 span:first-child,
+.st2 span:first-child {
+    color: #666;
+}
+
+.st1 {
+    font-size: 18px;
+    font-weight: 800;
+    color: #000;
+}
+
+/* ===== Divider ===== */
+
+.st4 hr {
+    margin: 12px 0;
+    opacity: 0.15;
+}
+
+/* ===== Section Title ===== */
+
+.tz1 {
+    font-weight: 800;
+    margin: 22px 0 14px;
+    font-size: 20px;
+}
+
+/* ===== Form Card ===== */
+
+form.bg-white {
+    border-radius: 14px !important;
+    border: 1px solid #ececec;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.05);
+}
+
+/* ===== Inputs ===== */
+
+.tt1 {
+    width: 100%;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin-bottom: 12px;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+.tt1:focus {
+    border-color: #ff4747;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(255,71,71,0.15);
+}
+
+/* ===== Button ===== */
+
+.btntt1 {
+    width: 100%;
+    background: linear-gradient(135deg, #ff4747, #ff6a3d);
+    border: none;
+    color: white;
+    padding: 14px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    transition: 0.25s;
+}
+
+.btntt1:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 18px rgba(255,71,71,0.35);
+}
+
+/* ===== Mobile ===== */
+
+@media (max-width: 768px) {
+
+    .st5,
+    .st4,
+    form.bg-white {
+        padding: 16px;
+        border-radius: 12px;
+    }
+
+    .list-group-item {
+        flex-direction: column;
+        align-items: flex-start !important;
+        gap: 6px;
+    }
+
+    .list-group-item span {
+        font-size: 14px;
+    }
+
+    .st1 {
+        font-size: 16px;
+    }
+
+    .tz1 {
+        font-size: 18px;
+    }
+}
+
+/* ===== Small Phones ===== */
+
+@media (max-width: 480px) {
+
+    .tt1 {
+        padding: 11px;
+        font-size: 14px;
+    }
+
+    .btntt1 {
+        padding: 12px;
+        font-size: 15px;
+    }
+}
+
+
+/* ===== FOOTER ===== */
+.footer {
+    background: #111;
+    color: #ccc;
+    padding: 40px 0 20px;
+    margin-top: auto; /* مهم */
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 15px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 25px;
+}
+
+.footer h5 {
+    color: #fff;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.footer p,
+.footer a {
+    color: #aaa;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    color: #ff9900;
+}
+
+.footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer ul li {
+    margin-bottom: 8px;
+}
+
+.footer-social a {
+    display: inline-block;
+    margin-right: 10px;
+    font-size: 18px;
+    color: #fff;
+}
+
+.footer-social a:hover {
+    color: #ff9900;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #333;
+    margin-top: 25px;
+    padding-top: 15px;
+    font-size: 13px;
+    color: #ffffff;
+}
+.footer {
+    flex-shrink: 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+    .col-9, .col-3 { width: 100%; max-width: 100%; flex: 100%; }
+    .order-summary { margin-top: 20px; }
+}
+
+@media (max-width: 768px) {
+    .cart-12 { flex-direction: column; align-items: flex-start; }
+    .cart-img { width: 100%; max-width: 240px; height: auto; }
+    .cart-info { width: 100%; }
+}

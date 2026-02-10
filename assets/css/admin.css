@@ -1,0 +1,367 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+/* ===== BODY ===== */
+body {
+    background-color: #f4f6f9;
+    color: #111;
+}
+
+/* ===== NAVBAR ===== */
+.navbar11 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    background: rgb(27, 17, 76); /* لون Navbar */
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    z-index: 1000;
+    padding: 0 20px;
+}
+
+.navbar11 .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-1212 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+    font-size: 1.2rem;
+    color: #ffffff;
+}
+
+.navbar-1212 img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* إزالة الخط تحت الروابط نهائياً */
+.nav-lk,
+.nav-lk:hover,
+.nav-lk:focus,
+.dropdownitem,
+.dropdownitem:hover,
+.dropdownitem:focus,
+.navbar-1212,
+.navbar-1212:hover,
+.navbar-1212:focus {
+    text-decoration: none !important;
+}
+
+/* ===== NAV LINKS ===== */
+.navbar1212 {
+    display: flex;
+    align-items: center;
+    color: ;
+    gap: 20px;
+    list-style: none;
+}
+
+.navbar1212 li {
+    position: relative;
+}
+
+.nav-lk {
+    color: #ffffff;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: 0.3s;
+    display: inline-block;
+}
+
+.nav-lk:hover {
+    background: #010b1f;
+    color: #fff;
+}
+
+/* ===== DROPDOWN ===== */
+.na13 .dropdownmenu {
+    position: absolute;
+    top: 38px;
+    left: 0;
+    background: #f8fafc;
+    border-radius: 8px;
+    min-width: 160px;
+    display: flex;
+    flex-direction: column;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    z-index: 999;
+}
+
+.na13:hover .dropdownmenu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.dropdownitem {
+    padding: 10px 15px;
+    color: #000000;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.dropdownitem:hover {
+    background: #00050f;
+    color: #fff;
+}
+
+/* ===== SIDEBAR ===== */
+.menu {
+    background-color: rgb(27, 17, 76);
+    width: 70px;
+    height: 100vh;
+    padding: 20px 10px;
+    overflow: hidden;
+    transition: width 0.4s ease;
+    position: fixed;
+    top: 60px; /* أسفل Navbar */
+    left: 0;
+}
+
+.menu:hover {
+    width: 220px;
+}
+
+.menu ul {
+    list-style: none;
+    padding: 0;
+}
+
+.menu ul li a {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+    white-space: nowrap;
+}
+
+.menu ul li a:hover,
+.menu ul li a.active {
+    background-color: rgb(36, 24, 130);
+}
+
+.menu ul li i {
+    font-size: 22px;
+    min-width: 30px;
+    text-align: center;
+}
+
+/* إخفاء النص عند Sidebar مصغر */
+.menu:not(:hover) ul li a span,
+.menu:not(:hover) .profile span {
+    display: none;
+}
+
+/* ===== PROFILE ===== */
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.profile img {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+}
+
+/* ===== LOGOUT ===== */
+.logout {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+
+.logout a {
+    display: block;
+    text-align: center;
+    padding: 10px;
+    background-color: rgb(246, 0, 0);
+    color: #fff;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.logout a:hover {
+    background-color: rgb(216, 38, 38);
+}
+
+/* ===== CONTENT ===== */
+.content {
+    margin-left: 70px;
+    padding: 90px 30px 30px;
+    transition: margin-left 0.4s ease;
+}
+
+.menu:hover ~ .content {
+    margin-left: 220px;
+}
+
+
+
+/* ===== CARDS ===== */
+.card-box{
+    background:#fff;
+    border-radius:14px;
+    padding:22px;
+    box-shadow:0 6px 18px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card-box:hover{
+    transform:translateY(-4px);
+}
+
+.card-box h6{
+    color:#64748b;
+    font-size:14px;
+}
+
+.card-box h3{
+    margin-top:10px;
+    font-weight:700;
+}
+
+/* ===== TABLE ===== */
+.table{
+    background:#fff;
+    border-radius:12px;
+    overflow:hidden;
+}
+
+.table thead{
+    background:#111;
+    color:#fff;
+}
+
+.table th,
+.table td{
+    padding:14px;
+    font-size:14px;
+}
+
+.table tbody tr:hover{
+    background:#f1f5f9;
+}
+
+/* ===== MOBILE ===== */
+
+
+
+
+
+
+
+
+
+
+
+table img{
+  border-radius:8px;
+  border:1px solid #ddd;
+}
+
+/* ===== MOBILE ===== */
+@media(max-width:768px){
+
+    .menu{width:60px;}
+    .menu:hover{width:180px;}
+
+    .content{
+        margin-left:60px;
+        padding:80px 15px;
+    }
+
+    .menu:hover ~ .content{
+        margin-left:180px;
+    }
+
+    .footer{
+        margin-left:60px;
+    }
+
+    .menu:hover ~ .footer{
+        margin-left:180px;
+    }
+
+    .table{
+        display:block;
+        overflow-x:auto;
+        white-space:nowrap;
+    }
+}
+
+/* ===== PROFILE CARD ===== */
+.profile-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.profile-card .profile-image {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.profile-card .profile-image img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 2px solid #1b114c;
+    object-fit: cover;
+}
+
+.profile-card .profile-image input[type="file"] {
+    padding: 6px;
+    font-size: 14px;
+}
+
+.profile-card .profile-image button {
+    padding: 8px 12px;
+    background: #1b114c;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.profile-card .profile-image button:hover {
+    background: #ff9d00;
+    color: #111;
+}
+
+.profile-card .profile-info p {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
