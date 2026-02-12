@@ -108,7 +108,7 @@ $res = mysqli_query($db, $sql);
             </a>
         </li>
 
-        <  <li>
+         <li>
             <a href="http://localhost/taja-market/index.php">
               <i class="fa-solid fa-eye"></i>
                 <span>Show Your Store</span>
